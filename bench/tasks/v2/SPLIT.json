@@ -1,0 +1,47 @@
+{
+ "splits": {
+  "dev": {
+   "pairs": 129,
+   "sha256": "45cbb3f0e2e3b3dda4ad2367414ee588dbbd427c61ae16e42ba4b952cf1f451f",
+   "by_kind": {
+    "dir": 16,
+    "file": 55,
+    "none": 58
+   },
+   "by_repo": {
+    "runanywhere-sdks": 48,
+    "uv": 66,
+    "wally": 15
+   }
+  },
+  "val": {
+   "pairs": 38,
+   "sha256": "a619145e50fff2fffcb0baa9da35609ab80b67dc52c45bca02d0f736f7709130",
+   "by_kind": {
+    "dir": 3,
+    "file": 18,
+    "none": 17
+   },
+   "by_repo": {
+    "runanywhere-sdks": 16,
+    "uv": 19,
+    "wally": 3
+   }
+  },
+  "test": {
+   "pairs": 76,
+   "sha256": "b980eafe74ac678e0bd89863398d9fdf73192192f9ceaf68606880addd31f1bd",
+   "by_kind": {
+    "dir": 13,
+    "file": 31,
+    "none": 32
+   },
+   "by_repo": {
+    "runanywhere-sdks": 37,
+    "uv": 35,
+    "wally": 4
+   }
+  }
+ },
+ "rule": "sha256(pair id) mod 100: dev 50%, val 20%, test 30%"
+}

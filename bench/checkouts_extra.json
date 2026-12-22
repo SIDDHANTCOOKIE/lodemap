@@ -1,0 +1,447 @@
+{
+ "runanywhere-sdks": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "067778a3832647ba05fb02ec9234822f6797d452",
+  "shallow": false
+ },
+ "runanywhere-sdks@07b69f17": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "48cd6f4485ca4da3b12ffe972f42b7d636a77e78",
+  "shallow": false
+ },
+ "runanywhere-sdks@08171edf": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "d1694e45a62e747e6fd6a65734d1644e4f5c62d0",
+  "shallow": false
+ },
+ "runanywhere-sdks@08d644ec": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "0398c47589e03ecf08c518622490025ed9535456",
+  "shallow": false
+ },
+ "runanywhere-sdks@0e168f8d": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "bc60e73050265a71b6d23176f36c769cdf833776",
+  "shallow": false
+ },
+ "runanywhere-sdks@1115142f": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "8ba64cf1d71b5f15a7d0f82051dcd56f299a544b",
+  "shallow": false
+ },
+ "runanywhere-sdks@124762c7": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "10bf28ef4baf6368a9899475b3a5e1da8734b36e",
+  "shallow": false
+ },
+ "runanywhere-sdks@125956a5": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "15a6e147a6c3301debf563655709305f8bfd3ef7",
+  "shallow": false
+ },
+ "runanywhere-sdks@1454abcd": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "a894f1424d1447cb84b639fcae79cfe34c43b32d",
+  "shallow": false
+ },
+ "runanywhere-sdks@19cc573f": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "b3edaa02efd6a13eea59d5de39cd39377d365dc7",
+  "shallow": false
+ },
+ "runanywhere-sdks@210f23f7": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "f5c5a11b793f9309079abe10a061490c1214c429",
+  "shallow": false
+ },
+ "runanywhere-sdks@248e9e09": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "d90232b96fbe2ecf5052625211ad899076fb801e",
+  "shallow": false
+ },
+ "runanywhere-sdks@269fe991": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "c98fa1b57d1e8ee9c58f008fb274ec203f987b1a",
+  "shallow": false
+ },
+ "runanywhere-sdks@2b91021b": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "e9394440d101ad71d430436df5022921a0b36dc3",
+  "shallow": false
+ },
+ "runanywhere-sdks@348f9ded": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "b97823d58657941b44e785055e54c8cbd12968dd",
+  "shallow": false
+ },
+ "runanywhere-sdks@348fd73b": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "eb0a0b58beb93a5df443dfbb63cfb56c7d361e6f",
+  "shallow": false
+ },
+ "runanywhere-sdks@352a363b": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "1a2b0327cb190eb065622bd1f234027e673e90c9",
+  "shallow": false
+ },
+ "runanywhere-sdks@37010c01": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "4b443b432c713dade1473dcb4ac1fbaf27a90183",
+  "shallow": false
+ },
+ "runanywhere-sdks@3e7b3949": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "9b77738bcc9d57b7d07d289ba3bf595bbe0ce81b",
+  "shallow": false
+ },
+ "runanywhere-sdks@43bb023a": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "ad4658d738304caff1b6ad0f7fed6660dd09f220",
+  "shallow": false
+ },
+ "runanywhere-sdks@44f60a83": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "ccb3e2615b4f55744ad6c9f831759d57163be68d",
+  "shallow": false
+ },
+ "runanywhere-sdks@48a210d3": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "db31339139fb0064d22e23a45169c15500c476bd",
+  "shallow": false
+ },
+ "runanywhere-sdks@4a1a0dc3": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "48593dcf11e2ca4787720972e1812cd51b8ef833",
+  "shallow": false
+ },
+ "runanywhere-sdks@4b37e3fe": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "0189e21ff2f3bbd84e66522ca14bfde111a07a5d",
+  "shallow": false
+ },
+ "runanywhere-sdks@4b9ed24c": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "378b72f33ce8d41beadc1f3439d6ac9fa6a64492",
+  "shallow": false
+ },
+ "runanywhere-sdks@4d4f92f6": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "950d156482cc64be56fec2331c9577a90b94f172",
+  "shallow": false
+ },
+ "runanywhere-sdks@52dabce8": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "f993143c755a509d7af1adf842a9e4120e3c8f74",
+  "shallow": false
+ },
+ "runanywhere-sdks@5329acaf": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "af3787e1856be550ff19bfce1a475a57d3d78fcd",
+  "shallow": false
+ },
+ "runanywhere-sdks@58786054": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "0ec5aeb3a9a669ac0d7aca674854212b4c54e70d",
+  "shallow": false
+ },
+ "runanywhere-sdks@5cacefc8": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "250ea6cc9a0dd6241bf0e86e3d711d9396dca94b",
+  "shallow": false
+ },
+ "runanywhere-sdks@5de63432": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "b23ddbd938a1bbe5a40e72b57db451911de1fbad",
+  "shallow": false
+ },
+ "runanywhere-sdks@5f7b91dc": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "2e8479aaa3b6af2caef8c29bfeb7456128278105",
+  "shallow": false
+ },
+ "runanywhere-sdks@6634c15e": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "dd2a42881a6c0e03f7846ad019768522ee673c35",
+  "shallow": false
+ },
+ "runanywhere-sdks@6a978c35": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "0006169bb6eeb5218d0a6bcef9a951e741294915",
+  "shallow": false
+ },
+ "runanywhere-sdks@6b5f227f": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "1f3789fbc9c388a5552344c2d848f701de6a19c2",
+  "shallow": false
+ },
+ "runanywhere-sdks@6df8cde1": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "84b3964dab1420019e92fb52a3988b2051206a65",
+  "shallow": false
+ },
+ "runanywhere-sdks@6e2d6fc9": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "9e7a16e2790bfe8939d67c37cf83d9db6fb301e0",
+  "shallow": false
+ },
+ "runanywhere-sdks@70ca7c20": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "bcafb7ccc37b93c7e5b489692821253e17859246",
+  "shallow": false
+ },
+ "runanywhere-sdks@77f518c4": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "4ff510a5324da58c6253ddf2e857262da9d1493a",
+  "shallow": false
+ },
+ "runanywhere-sdks@78670127": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "262bb6244d40002d4dfeb2b056930890401cc04d",
+  "shallow": false
+ },
+ "runanywhere-sdks@7ba07277": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "3e4d822a8fcd665a264058280366154c14f8a02d",
+  "shallow": false
+ },
+ "runanywhere-sdks@7f56fe8c": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "e376f9b08e6bc2ac87af76f0b823be46b58cb3d2",
+  "shallow": false
+ },
+ "runanywhere-sdks@80424be0": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "7eb062cc47f72c30db9f7dd5a6f037c2fbce8150",
+  "shallow": false
+ },
+ "runanywhere-sdks@80918b46": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "99374811440a217010cfc2647704bc45c4a691bc",
+  "shallow": false
+ },
+ "runanywhere-sdks@80f4d76f": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "f363f0d5f922b758a472e98470c46132f10d9847",
+  "shallow": false
+ },
+ "runanywhere-sdks@8508673b": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "7ed42a7b2acba9017e607fb9a92fc910d8ce3658",
+  "shallow": false
+ },
+ "runanywhere-sdks@88c2911d": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "f0e313ceff56ff9599b4d324628a2558dba98b6d",
+  "shallow": false
+ },
+ "runanywhere-sdks@992e9f0c": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "0ea409dc78c4d1d74b8b0941346901566ee24732",
+  "shallow": false
+ },
+ "runanywhere-sdks@9b72070f": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "10f2b20b7d1c82ae8c2396847fa2fb44a3b4db6d",
+  "shallow": false
+ },
+ "runanywhere-sdks@9c773430": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "de24d271e1299557a5ac35e4c7b91bf377f7010a",
+  "shallow": false
+ },
+ "runanywhere-sdks@9cc28e50": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "bdd8b7261118f5bc418664e41b6b96923732a855",
+  "shallow": false
+ },
+ "runanywhere-sdks@9e6ad43e": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "82ce63d0fcb159877462deaf45e95928a10243a8",
+  "shallow": false
+ },
+ "runanywhere-sdks@a1595c82": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "173d72366e362641d84f8393c341978a42f738d2",
+  "shallow": false
+ },
+ "runanywhere-sdks@aaf91732": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "d0a5885b625f679705e44a84e1029794bf5ee5a8",
+  "shallow": false
+ },
+ "runanywhere-sdks@ac2aef29": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "1eb7542718b59b937a5ba91427d02b06b326cf77",
+  "shallow": false
+ },
+ "runanywhere-sdks@ad4658d7": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "7b345beb2d384ac22e89a624172d51b8d29bb923",
+  "shallow": false
+ },
+ "runanywhere-sdks@b3649664": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "27eaf72a09a49e6c7532a272601bd0fcd2eca371",
+  "shallow": false
+ },
+ "runanywhere-sdks@b4f89f65": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "fc2c079998a1c4396d3e1674f065e0cfdce5a9c7",
+  "shallow": false
+ },
+ "runanywhere-sdks@b8f26d67": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "91608a46c10937c8a1583e3a62d4bcdcefae111a",
+  "shallow": false
+ },
+ "runanywhere-sdks@b920a32c": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "4ff6610cf77c51485197c52ec0c93f486fa78230",
+  "shallow": false
+ },
+ "runanywhere-sdks@bd1d19ec": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "dce11628d72125faa0177d57cc9985aa2f471029",
+  "shallow": false
+ },
+ "runanywhere-sdks@bd652635": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "81da0231beb53dacaa0aaa73c55262549ec92deb",
+  "shallow": false
+ },
+ "runanywhere-sdks@c0408350": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "b2ad3f0818859730eae5c65a33debef19aae6d59",
+  "shallow": false
+ },
+ "runanywhere-sdks@c08ace46": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "71150f6281942b17c3ea47359d5f122216e3a474",
+  "shallow": false
+ },
+ "runanywhere-sdks@c2091a83": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "345365ec9856026ce70fb61ddd2fd93f6689dfd9",
+  "shallow": false
+ },
+ "runanywhere-sdks@c370e66a": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "6eb942afa347d97efec49ba2af8e765a8c1e8d2b",
+  "shallow": false
+ },
+ "runanywhere-sdks@cd2abc73": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "e404ae14d1960e22584cf95b97563d74b569857a",
+  "shallow": false
+ },
+ "runanywhere-sdks@d0017d8c": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "a396faf9c935ec287225e6d41c611d34f632116d",
+  "shallow": false
+ },
+ "runanywhere-sdks@d0a5885b": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "dfaba2bd4896c01e22c4e117c1b695d0a0ee5723",
+  "shallow": false
+ },
+ "runanywhere-sdks@d1961310": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "aceb1fc051ccd9fd6baaea278331bde513714846",
+  "shallow": false
+ },
+ "runanywhere-sdks@da2fffcf": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "addd4feea44e3c074d96b0ae1b7a66346543b127",
+  "shallow": false
+ },
+ "runanywhere-sdks@db212bf2": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "bc73c6bc8e0c367396838d3514eb4652539bc5db",
+  "shallow": false
+ },
+ "runanywhere-sdks@e11e44d1": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "85ffd64c82cb3fde675385521e27834971c5e385",
+  "shallow": false
+ },
+ "runanywhere-sdks@e25d163c": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "2e5b5eb86f4a924baea82a5119dab4c90983ec36",
+  "shallow": false
+ },
+ "runanywhere-sdks@e2f8544b": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "79d590ec05c3ece0a6541d32838ffd1330731037",
+  "shallow": false
+ },
+ "runanywhere-sdks@ea624dfc": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "20956fb868828a6362ba918084eb6504a5e97630",
+  "shallow": false
+ },
+ "runanywhere-sdks@ee8663e0": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "9b6e417bee035ce5b4346f5e5ff70e8f0bdc8123",
+  "shallow": false
+ },
+ "runanywhere-sdks@ee86d2ea": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "45b979037537473a325f2cfef1fe26ce02a8f287",
+  "shallow": false
+ },
+ "runanywhere-sdks@ef4ada55": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "b3649664006d5767b8733990db3605ce6799c8d6",
+  "shallow": false
+ },
+ "runanywhere-sdks@f05edad0": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "178718b41acfe3d5bc4cb58d90695c5056ab704d",
+  "shallow": false
+ },
+ "runanywhere-sdks@f0e102db": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "146d8f24b139bcab6086904fe4c5813c759e17b1",
+  "shallow": false
+ },
+ "runanywhere-sdks@f0e313ce": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "2b6a40fb0722d12aba5945fc82a1408cc879c155",
+  "shallow": false
+ },
+ "runanywhere-sdks@f44c8dc1": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "b6d0646e3c0cb1df6871313ebee17488b6041ffe",
+  "shallow": false
+ },
+ "runanywhere-sdks@f94c7913": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "771b98e84c927346c5f791234033a86d57dfb3c9",
+  "shallow": false
+ },
+ "runanywhere-sdks@f993143c": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "1e94aab81123640d36b81150901aaccd20b415ee",
+  "shallow": false
+ },
+ "runanywhere-sdks@f9e6b622": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "33f7c8af5810a3284a7b1fa5d14293b35c723531",
+  "shallow": false
+ },
+ "runanywhere-sdks@fafb6043": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "08171edf47bb8ea5d633040a6b57c4d6d6f46964",
+  "shallow": false
+ },
+ "runanywhere-sdks@fef4052d": {
+  "url": "https://github.com/RunanywhereAI/runanywhere-sdks.git",
+  "commit": "a779308912e3e65650e81fef6abf10f60a6deb73",
+  "shallow": false
+ },
+ "uv": {
+  "url": "https://github.com/astral-sh/uv",
+  "commit": "cd77194679b118ac7cb7e19961bf3516178331ba",
+  "shallow": false
+ }
+}

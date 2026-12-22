@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lodemap"
+version = "0.1.0"
+description = "Token-lean code context (symbol index + MCP server) for AI coding agents"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Siddhant Kaushik" }]
+requires-python = ">=3.11"
+keywords = ["mcp", "model-context-protocol", "code-search", "tree-sitter", "ai-agents", "claude-code"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development",
+  "Topic :: Text Processing :: Indexing",
+]
+dependencies = [
+  "tree-sitter>=0.26",
+  "tree-sitter-language-pack>=1.22,<1.23",
+  "mcp>=2.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+embed = ["fastembed>=0.4"]  # optional: local embeddings for fact-memory matching
+
+[project.urls]
+Homepage = "https://github.com/SIDDHANTCOOKIE/lodemap"
+Repository = "https://github.com/SIDDHANTCOOKIE/lodemap"
+Issues = "https://github.com/SIDDHANTCOOKIE/lodemap/issues"
+
+[project.scripts]
+lodemap = "lodemap.cli:main"
+
+[tool.setuptools]
+packages = ["lodemap"]
+
+[tool.setuptools.package-data]
+lodemap = ["queries/*.scm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

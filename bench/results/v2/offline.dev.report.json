@@ -1,0 +1,77 @@
+{
+ "gold": {
+  "threshold": 0.1991,
+  "kinds": {
+   "file": {
+    "n": 55,
+    "top1_without": 25,
+    "top1_with": 28,
+    "hits": 14,
+    "hits_right": 13
+   },
+   "dir": {
+    "n": 16,
+    "top1_without": 10,
+    "top1_with": 10,
+    "hits": 0,
+    "hits_right": 0
+   },
+   "none": {
+    "n": 58,
+    "top1_without": 28,
+    "top1_with": 28,
+    "hits": 2,
+    "hits_right": 1
+   }
+  },
+  "hits": 16,
+  "hits_right": 14,
+  "precision": 0.875,
+  "precision_low": 0.6397666856325172,
+  "made_worse": 0,
+  "cross_queries": 516,
+  "cross_hits": 0
+ },
+ "ranked": {
+  "threshold": Infinity,
+  "kinds": {
+   "file": {
+    "n": 55,
+    "top1_without": 25,
+    "top1_with": 25,
+    "hits": 0,
+    "hits_right": 0
+   },
+   "dir": {
+    "n": 16,
+    "top1_without": 10,
+    "top1_with": 10,
+    "hits": 0,
+    "hits_right": 0
+   },
+   "none": {
+    "n": 58,
+    "top1_without": 28,
+    "top1_with": 28,
+    "hits": 0,
+    "hits_right": 0
+   }
+  },
+  "hits": 0,
+  "hits_right": 0,
+  "precision": null,
+  "precision_low": 0.0,
+  "made_worse": 0,
+  "cross_queries": 516,
+  "cross_hits": 0
+ },
+ "criteria": {
+  "2 upper bound: right file first on >=70% of related pairs, none made worse": false,
+  "3 realistic: precision >=0.8 (lower bound >=0.6), zero hits on >=500 unrelated queries": false
+ },
+ "split": "dev",
+ "thresholds": {
+  "gold": 0.1991,
+  "ranked": Infinity
+ }
+}

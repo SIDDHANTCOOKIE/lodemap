@@ -1,0 +1,2 @@
+bench/results/*.jsonl -text
+bench/tasks/v2/*.jsonl -text

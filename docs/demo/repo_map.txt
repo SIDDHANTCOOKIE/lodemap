@@ -1,0 +1,36 @@
+runanywhere-sdks: 2241 files, 31495 symbols; cpp 822 ts 495 kt 250 swift 224 dart 203 py 105 c 73 | RunAnywhere
+layout (dir files lang: subdirs):
+ bindings/ 1598 ts+: react-native/ 384, swift/ 318 swift+, web/ 240 ts, flutter/ 228 dart, kotlin/ 216 kt, electron/ 126, python/ 79 py, proto-ts/ 7 ts
+ core/ 530 cpp: src/ 242, include/ 164, tests/ 115, docs/ 5 ts+, scripts/ 2 py, cmake/ 1, tools/ 1
+ engines/ 87 cpp: qhexrt/ 21, sherpa/ 16, onnx/ 14, llamacpp/ 12, cloud/ 10, mlx/ 6, common/ 5, neurt/ 3
+ idl/ 11 py: codegen/ 11
+ scripts/ 8 py: release/ 3, validation/ 3, ci/ 2
+entry points:
+ main: core/tools/runanywhere-server.cpp:168, idl/codegen/* x9 (e.g. generate_cpp_defaults.py:141)
+ cli/server: bindings/python/runanywhere/__main__.py, bindings/electron/src/process/main.ts
+ api roots: Package.swift, bindings/swift/Package.swift, bindings/electron/src/index.ts, bindings/proto-ts/src/index.ts
+ main: scripts/ci/check_agent_skills.py:140, scripts/release/prepublish_check.py:314
+hubs (resolved symbol, path:line, <-N referencing files):
+ rac_proto_buffer_free fn core/src/foundation/rac_proto_buffer.cpp:127 <-86f
+ rac_proto_buffer_init fn core/src/foundation/rac_proto_buffer.cpp:46 <-82f
+ rac_proto_buffer_set_error fn core/src/foundation/rac_proto_buffer.cpp:109 <-56f
+ backendNotAvailable meth bindings/web/packages/core/src/Foundation/SDKException.ts:452 <-39f
+ rac_plugin_register fn core/src/plugin/rac_plugin_registry.cpp:325 <-34f
+ ProtoWasmBridge class bindings/web/packages/core/src/runtime/ProtoWasm.ts:64 <-33f
+ RacNative class bindings/flutter/packages/runanywhere/lib/core/native/rac_native.dart:2599 <-31f
+ rac_free fn core/src/core/rac_memory.cpp:29 <-31f
+ DartBridge class bindings/flutter/packages/runanywhere/lib/native/dart_bridge.dart:54 <-30f
+purposes:
+ core/: RunAnywhere Commons (core/README.md:1)
+ bindings/react-native/: RunAnywhere React Native SDK (bindings/react-native/README.md:1)
+ bindings/swift/: RunAnywhere Swift SDK (bindings/swift/README.md:1)
+ bindings/web/: RunAnywhere Web SDK (bindings/web/README.md:1)
+key files (<-N files use it):
+ core/src/foundation/rac_proto_buffer.cpp <-131f 9sym - Shared C ABI ownership helpers for serialized proto byte buffers.
+ bindings/kotlin/src/main/kotlin/com/runanywhere/sdk/native/bridge/RunAnywhereBridge.kt <-58f 376sym - JNI Bridge for runanywhere-commons C API (rac_* functions).
+ bindings/flutter/packages/runanywhere/lib/native/dart_bridge.dart <-54f 45sym
+ bindings/web/packages/core/src/Foundation/SDKException.ts <-48f 35sym - RunAnywhere Web SDK - SDKException.
+deps (area -> area: resolved refs):
+ bindings/flutter -> core 460, bindings/electron 2
+ bindings/react-native -> core 314, engines 15, bindings/electron 6, bindings/web 6, bindings/proto-ts 4 +1
+ core -> engines 274, runtimes 5, bindings/react-native 2, bindings/web 2

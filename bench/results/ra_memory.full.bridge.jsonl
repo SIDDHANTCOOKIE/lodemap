@@ -1,0 +1,3 @@
+{"t": 1792534759.1906993, "secs": 13.0, "model": "haiku", "kind": "json", "calls": 1, "parsed": true, "error": false, "input": 2, "output": 1128, "cache_read": 12211, "cache_write": 1286, "cost_usd": 0.000944, "prompt_chars": 35364}
+{"t": 1792535520.9449594, "secs": 8.6, "model": "haiku", "kind": "json", "calls": 1, "parsed": true, "error": false, "input": 2, "output": 1281, "cache_read": 12211, "cache_write": 1479, "cost_usd": 0.001059, "prompt_chars": 35991}
+{"t": 1792535576.167039, "secs": 9.1, "model": "haiku", "kind": "json", "calls": 1, "parsed": true, "error": false, "input": 2, "output": 1291, "cache_read": 12211, "cache_write": 2158, "cost_usd": 0.001199, "prompt_chars": 37214}

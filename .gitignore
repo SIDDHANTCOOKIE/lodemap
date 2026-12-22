@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.egg-info/
+.codectx/
+.lodemap/
+bench/repos/
+bench/results/transcripts/
+bench/results/memory-state/
+bench/results/mcp-*.json
+bench/results/*.log
+bench/.venv*/
+.claude/worktrees/
+bench/supermemory-server/
+.quarry/

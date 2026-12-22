@@ -1,0 +1,70 @@
+# Re-score of the held-out search benchmark. Produced by bench/bootstrap.py (seed 0, 10,000 resamples).
+
+## runanywhere-sdks (40 tasks x 2 runs)
+arm vs base                    metric     n        arm       base       diff           95% CI of diff     rel      95% CI of rel  sig
+codectx vs vanilla             dollars   40    $0.0813    $0.0872   -$0.0059     -$0.0106 .. -$0.0012   -6.8%     -11.9 .. -1.4%  yes
+codectx vs vanilla             tokens    40    107,684    114,562     -6,878        -17,920 .. +4,123   -6.0%     -14.7 .. +3.8%  no
+codectx vs vanilla             turns     40       4.30       5.01      -0.71           -1.19 .. -0.28  -14.2%     -22.1 .. -5.9%  yes
+codectx vs vanilla             hit1      40      80.0%      78.8%     +1.3pt           -2.5 .. +5.0pt                             no
+codectx vs graphify            dollars   40    $0.0813    $0.0771   +$0.0042     -$0.0046 .. +$0.0140   +5.4%     -5.7 .. +19.2%  no
+codectx vs graphify            tokens    40    107,684    128,990    -21,306        -39,059 .. -4,496  -16.5%     -27.3 .. -3.7%  yes
+codectx vs graphify            turns     40       4.30       4.83      -0.53           -1.05 .. -0.04  -10.9%     -20.4 .. -0.7%  yes
+codectx vs graphify            hit1      40      80.0%      77.5%     +2.5pt           -2.5 .. +7.5pt                             no
+graphify vs vanilla            dollars   40    $0.0771    $0.0872   -$0.0101     -$0.0189 .. -$0.0020  -11.6%     -20.6 .. -2.4%  yes
+graphify vs vanilla            tokens    40    128,990    114,562    +14,427          -263 .. +29,765  +12.6%     -0.2 .. +26.8%  no
+graphify vs vanilla            turns     40       4.83       5.01      -0.19           -0.66 .. +0.28   -3.7%     -12.4 .. +6.1%  no
+graphify vs vanilla            hit1      40      77.5%      78.8%     -1.2pt           -6.2 .. +2.5pt                             no
+codectx-only vs vanilla        dollars   40    $0.0788    $0.0872   -$0.0083     -$0.0166 .. +$0.0002   -9.6%     -18.5 .. +0.2%  no
+codectx-only vs vanilla        tokens    40    100,406    114,562    -14,156        -32,230 .. +4,656  -12.4%     -26.6 .. +4.3%  no
+codectx-only vs vanilla        turns     40       4.34       5.01      -0.67           -1.48 .. +0.14  -13.5%     -27.5 .. +3.0%  no
+codectx-only vs vanilla        hit1      40      78.8%      78.8%     +0.0pt           -3.8 .. +3.8pt                             no
+codectx-only vs graphify       dollars   40    $0.0788    $0.0771   +$0.0018     -$0.0089 .. +$0.0128   +2.3%    -10.9 .. +17.5%  no
+codectx-only vs graphify       tokens    40    100,406    128,990    -28,583        -53,451 .. -3,313  -22.2%     -37.6 .. -2.9%  yes
+codectx-only vs graphify       turns     40       4.34       4.83      -0.49           -1.34 .. +0.44  -10.1%     -26.2 .. +9.5%  no
+codectx-only vs graphify       hit1      40      78.8%      77.5%     +1.2pt           -2.5 .. +6.2pt                             no
+
+## astral-sh/uv (40 tasks x 2 runs)
+arm vs base                    metric     n        arm       base       diff           95% CI of diff     rel      95% CI of rel  sig
+codectx vs vanilla             dollars   40    $0.0433    $0.0468   -$0.0035     -$0.0081 .. +$0.0006   -7.5%     -16.2 .. +1.3%  no
+codectx vs vanilla             tokens    40     69,009     74,057     -5,047        -16,625 .. +4,415   -6.8%     -19.9 .. +6.6%  no
+codectx vs vanilla             turns     40       4.01       4.74      -0.72           -1.41 .. -0.16  -15.3%     -26.7 .. -3.7%  yes
+codectx vs vanilla             hit1      40      81.2%      85.0%     -3.7pt           -8.8 .. +0.0pt                             no
+codectx vs graphify            dollars   40    $0.0433    $0.0562   -$0.0129     -$0.0181 .. -$0.0080  -22.9%    -29.8 .. -15.4%  yes
+codectx vs graphify            tokens    40     69,009    104,849    -35,840       -50,963 .. -22,528  -34.2%    -42.8 .. -24.4%  yes
+codectx vs graphify            turns     40       4.01       4.64      -0.62           -1.24 .. -0.06  -13.5%     -24.6 .. -1.5%  yes
+codectx vs graphify            hit1      40      81.2%      80.0%     +1.2pt           +0.0 .. +3.8pt                             no
+graphify vs vanilla            dollars   40    $0.0562    $0.0468   +$0.0094     +$0.0056 .. +$0.0131  +20.1%    +11.9 .. +28.8%  yes
+graphify vs vanilla            tokens    40    104,849     74,057    +30,792       +22,635 .. +39,420  +41.6%    +30.7 .. +54.4%  yes
+graphify vs vanilla            turns     40       4.64       4.74      -0.10           -0.51 .. +0.31   -2.1%     -10.2 .. +7.2%  no
+graphify vs vanilla            hit1      40      80.0%      85.0%     -5.0pt          -10.0 .. -1.2pt                             yes
+codectx-only vs vanilla        dollars   40    $0.0422    $0.0468   -$0.0046     -$0.0113 .. +$0.0020   -9.8%     -22.5 .. +4.6%  no
+codectx-only vs vanilla        tokens    40     63,964     74,057    -10,093        -26,313 .. +5,044  -13.6%     -31.1 .. +7.6%  no
+codectx-only vs vanilla        turns     40       4.11       4.74      -0.62           -1.55 .. +0.25  -13.2%     -29.2 .. +5.7%  no
+codectx-only vs vanilla        hit1      40      83.8%      85.0%     -1.2pt           -3.8 .. +0.0pt                             no
+codectx-only vs graphify       dollars   40    $0.0422    $0.0562   -$0.0140     -$0.0211 .. -$0.0074  -24.9%    -34.7 .. -13.9%  yes
+codectx-only vs graphify       tokens    40     63,964    104,849    -40,885       -60,965 .. -23,042  -39.0%    -50.9 .. -24.6%  yes
+codectx-only vs graphify       turns     40       4.11       4.64      -0.53           -1.40 .. +0.34  -11.3%     -27.6 .. +8.2%  no
+codectx-only vs graphify       hit1      40      83.8%      80.0%     +3.7pt           +0.0 .. +8.8pt                             no
+
+## pooled (80 tasks, resampled within each repo)
+arm vs base                    metric     n        arm       base       diff           95% CI of diff     rel      95% CI of rel  sig
+codectx vs vanilla             dollars   80    $0.0623    $0.0670   -$0.0047     -$0.0080 .. -$0.0015   -7.0%     -11.6 .. -2.4%  yes
+codectx vs vanilla             tokens    80     88,347     94,309     -5,963        -14,026 .. +1,527   -6.3%     -13.9 .. +1.7%  no
+codectx vs vanilla             turns     80       4.16       4.88      -0.72           -1.13 .. -0.35  -14.7%     -21.7 .. -7.5%  yes
+codectx vs vanilla             hit1      80      80.6%      81.9%     -1.2pt           -4.4 .. +1.2pt                             no
+codectx vs graphify            dollars   80    $0.0623    $0.0666   -$0.0044     -$0.0095 .. +$0.0010   -6.5%     -13.6 .. +1.5%  no
+codectx vs graphify            tokens    80     88,347    116,919    -28,573       -39,884 .. -17,781  -24.4%    -31.5 .. -16.5%  yes
+codectx vs graphify            turns     80       4.16       4.73      -0.58           -0.97 .. -0.19  -12.2%     -19.4 .. -4.3%  yes
+codectx vs graphify            hit1      80      80.6%      78.8%     +1.9pt           -0.6 .. +5.0pt                             no
+graphify vs vanilla            dollars   80    $0.0666    $0.0670   -$0.0003     -$0.0051 .. +$0.0042   -0.5%      -7.3 .. +6.5%  no
+graphify vs vanilla            tokens    80    116,919     94,309    +22,610       +14,238 .. +31,475  +24.0%    +14.7 .. +33.9%  yes
+graphify vs vanilla            turns     80       4.73       4.88      -0.14           -0.46 .. +0.17   -2.9%      -9.1 .. +3.7%  no
+graphify vs vanilla            hit1      80      78.8%      81.9%     -3.1pt           -6.2 .. +0.0pt                             no
+codectx-only vs vanilla        dollars   80    $0.0605    $0.0670   -$0.0065     -$0.0118 .. -$0.0012   -9.7%     -17.1 .. -1.9%  yes
+codectx-only vs vanilla        tokens    80     82,185     94,309    -12,124          -24,355 .. -188  -12.9%     -24.1 .. -0.2%  yes
+codectx-only vs vanilla        turns     80       4.22       4.88      -0.65           -1.26 .. -0.06  -13.3%     -24.4 .. -1.2%  yes
+codectx-only vs vanilla        hit1      80      81.2%      81.9%     -0.6pt           -2.5 .. +1.2pt                             no
+codectx-only vs graphify       dollars   80    $0.0605    $0.0666   -$0.0061     -$0.0125 .. +$0.0003   -9.2%     -18.0 .. +0.4%  no
+codectx-only vs graphify       tokens    80     82,185    116,919    -34,734       -50,244 .. -19,383  -29.7%    -39.9 .. -17.7%  yes
+codectx-only vs graphify       turns     80       4.22       4.73      -0.51           -1.11 .. +0.11  -10.7%     -22.4 .. +2.5%  no
+codectx-only vs graphify       hit1      80      81.2%      78.8%     +2.5pt           +0.0 .. +5.6pt                             no
